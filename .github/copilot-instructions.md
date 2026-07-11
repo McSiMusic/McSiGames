@@ -1,0 +1,4 @@
+- [x] Verify that the copilot-instructions.md file in the .github directory is created.
+- [ ] Scaffold a React 19 project using Vite and TypeScript.
+- [ ] Install dependencies and verify the build.
+- [ ] Create a README with startup instructions.
